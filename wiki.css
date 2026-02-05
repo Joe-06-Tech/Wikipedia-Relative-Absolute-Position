@@ -1,0 +1,165 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.divpara{
+    width: 220px;
+    background-color: #ffe49c;
+}
+
+.divpara p{
+    padding:4px 4px;
+}
+
+.relative{
+    position: relative;
+    top: 170px;
+    left: 550px;
+    width: 200px;
+}
+
+.upper{
+    position: absolute;
+    left: 540px;
+    top: 30px;
+}
+
+.upper h1{
+    margin-left: 18px;
+}
+
+.lower{
+    background-color: #ffe49c;
+    border: 1px solid white;
+    padding: 15px 20px;
+    color: #402122;
+    font-size: 15px;
+    font-weight:bold;
+    position: absolute;
+    left: 531px;
+    top: 400px;
+}
+
+.lower:hover{
+    background-color: black;
+    color: blue;
+    border: 1px solid white;
+}
+
+.btn{
+    background-color: white;
+    border: none;
+    padding: 2px 3px;
+}
+
+.btn:hover{
+    background-color: gray;
+}
+
+.btn p{
+    color: #88a3e8;
+    font-weight: bold;
+    font-size: 15px;
+
+}
+
+.btn p:hover{
+    text-decoration: underline 2px;
+}
+
+#link1{
+    position: absolute;
+    top: 110px;
+    left: 470px
+}
+
+#link2{
+    position: absolute;
+    top: 160px;
+    left: 430px
+}
+
+#link5{
+    position: absolute;
+    top: 215px;
+    left: 420px
+}
+
+#link4{
+    position: absolute;
+    top: 275px;
+    left: 440px
+}
+
+#link6{
+    position: absolute;
+    top: 340px;
+    left: 460px
+}
+
+#link7{
+    position: absolute;
+    top: 110px;
+    left: 715px
+}
+
+#link8{
+    position: absolute;
+    top: 160px;
+    left: 750px
+}
+
+#link3{
+    position: absolute;
+    top: 215px;
+    left: 760px
+}
+
+#link9{
+    position: absolute;
+    top: 275px;
+    left: 750px
+}
+
+#link10{
+    position: absolute;
+    top: 340px;
+    left: 750px
+}
+
+#fstpara{
+    position: absolute;
+    left: 400px;
+    top: 460px;
+}
+
+#sndpara{
+    position: absolute;
+    left: 453px;
+    top: 480px;
+}
+
+#input{
+    position: absolute;
+    top:520px;
+    left: 470px
+}
+
+.icon{
+    position: absolute;
+    top:520px;
+    left: 800px;
+    background-color: blue;
+    padding: 3.4px 0px;
+    margin-left: 3px;
+
+}
+
+.wiki{
+    position: absolute;
+    top:570px;
+    left: 520px;
+    padding: 10px 30px;
+}
